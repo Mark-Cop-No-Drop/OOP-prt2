@@ -1,0 +1,22 @@
+import sys
+
+
+class Character:
+    def __init__(self, name, health):
+        self.name = name
+        self.health = health
+
+    def damage(self, ammount):
+        if(self.health-ammount>0):
+            print("Your health is now : ", self.health)
+        else:
+            print ("You are dead")
+            sys.exit()
+    def H(self, ammount):
+        self.health+=ammount
+        print("Your health is now : ", self.health)
+
+Character1 = Character("Apple James", 12)
+
+Character1.damage(2)
+Character1.H(1)
