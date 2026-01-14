@@ -1,0 +1,22 @@
+class Student:
+    def __init__(self, name):
+        self.name = name
+        self.grade = 0
+
+    def view_grade(self):
+        if self.grade < 0:
+            print(self.name, "has no grade yet")
+        else:
+            print(self.name, "your grade is", self.grade)
+
+
+class Teacher:
+    def assign_grade(self, student, amount):
+        student.grade = amount
+
+
+student1 = Student("Blake")
+teacher1 = Teacher()
+
+teacher1.assign_grade(student1, 90)
+student1.view_grade()
